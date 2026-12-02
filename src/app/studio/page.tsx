@@ -47,7 +47,7 @@ export default function Studio() {
           </div>
           <div className="relative aspect-[16/10] overflow-hidden bg-ink">
             <Image
-              src={studioPhoto?.src ?? "/photos/weddings/IMG_3177.JPG.jpeg"}
+              src={studioPhoto?.src ?? "/photos/weddings/IMG_3177.JPG.webp"}
               alt={studioPhoto?.alt ?? "Wedding photograph by WRITE WITH LIGHT PHOTOGRAPHY"}
               fill
               sizes="(max-width: 1024px) 100vw, 55vw"

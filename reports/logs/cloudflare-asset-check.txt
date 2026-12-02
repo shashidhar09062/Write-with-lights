@@ -1,0 +1,32 @@
+PASS  bundle: no asset exceeds 25 MiB — 157 assets, largest 1.83 MiB (photos/pre-weddings/IMG_3007.JPG-full.webp)
+PASS  bundle: photo assets are WebP only
+PASS  bundle: photo asset count — 122 files
+PASS  route / responds 200 — status 200
+PASS  route /portfolio responds 200 — status 200
+PASS  route /portfolio/weddings responds 200 — status 200
+PASS  gallery /portfolio/weddings shows 12 photographs — 12 image references
+PASS  route /portfolio/pre-weddings responds 200 — status 200
+PASS  gallery /portfolio/pre-weddings shows 11 photographs — 11 image references
+PASS  route /portfolio/portraits responds 200 — status 200
+PASS  gallery /portfolio/portraits shows 16 photographs — 16 image references
+PASS  route /portfolio/fashion responds 200 — status 200
+PASS  gallery /portfolio/fashion shows 13 photographs — 13 image references
+PASS  route /portfolio/events responds 200 — status 200
+PASS  gallery /portfolio/events shows 1 photographs — 1 image references
+PASS  route /studio responds 200 — status 200
+PASS  route /studio/weddings responds 200 — status 200
+PASS  route /studio/pre-weddings responds 200 — status 200
+PASS  route /studio/portraits responds 200 — status 200
+PASS  route /studio/fashion responds 200 — status 200
+PASS  route /studio/events responds 200 — status 200
+PASS  route /academy responds 200 — status 200
+PASS  route /academy/courses responds 200 — status 200
+PASS  route /about responds 200 — status 200
+PASS  no stale JPEG/PNG photo references
+PASS  every referenced photograph resolves (200) — 116 unique URLs
+PASS  every referenced photograph is served as WebP — 0 unexpected types
+PASS  every referenced photograph is under 25 MiB
+PASS  all portfolio and academy photographs are referenced — 56 required, 0 unreferenced
+INFO  founder photographs: 2/5 used by the current layout (3 published but not placed).
+
+--- 29/29 CHECKS PASSED ---

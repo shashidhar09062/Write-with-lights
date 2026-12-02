@@ -22,7 +22,7 @@ export default function About() {
         <div className="mx-auto grid max-w-[1200px] gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-ink-3">
             <Image
-              src="/photos/weddings/IMG_3177.JPG.jpeg"
+              src="/photos/weddings/IMG_3177.JPG.webp"
               alt="Cinematic wedding photograph captured in dramatic light by WRITE WITH LIGHT Photography"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -50,7 +50,7 @@ export default function About() {
         <div className="mx-auto grid max-w-[1200px] gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-ink-3">
             <Image
-              src="/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (1).jpeg"
+              src="/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (1).webp"
               alt="Girish Payani, founder of WRITE WITH LIGHT PHOTOGRAPHY, holding a camera"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

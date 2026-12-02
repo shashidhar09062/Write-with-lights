@@ -33,7 +33,7 @@ export const courses: Course[] = [
     tagline: "The essential visual language of light, exposure and composition.",
     description:
       "A foundational course for anyone beginning their photography journey — covering exposure, light, composition and the practical craft of seeing and capturing images with intention.",
-    image: "/photos/academy/Photography Workshop in a Warm Studio-1.png",
+    image: "/photos/academy/Photography Workshop in a Warm Studio-1.webp",
     whoShouldJoin: [
       "Beginners picking up a camera for the first time.",
       "Photographers preparing for professional work.",
@@ -95,7 +95,7 @@ export const courses: Course[] = [
     tagline: "Capture the story of your wedding with confidence and artistry.",
     description:
       "Wedding photography education for couples, photographers and storytellers covering coverage planning, lighting, storytelling and the craft of documenting weddings with sensitivity and style.",
-    image: "/photos/academy/Golden Hour Photography Workshop-3.png",
+    image: "/photos/academy/Golden Hour Photography Workshop-3.webp",
     whoShouldJoin: [
       "Couples preparing for their wedding coverage.",
       "Amateur photographers who want wedding-level guidance.",
@@ -153,7 +153,7 @@ export const courses: Course[] = [
     tagline: "Cinema-grade capture for stories that move.",
     description:
       "Training for wedding and event videography — camera fundamentals, storytelling through motion, framing for video and planning shoots that capture emotion.",
-    image: "/photos/academy/Cinematic Studio Portrait Workshop-2.png",
+    image: "/photos/academy/Cinematic Studio Portrait Workshop-2.webp",
     whoShouldJoin: [
       "Couples adding film to their wedding story.",
       "Photographers moving into moving images.",
@@ -201,7 +201,7 @@ export const courses: Course[] = [
     tagline: "Studio control: light, modifiers and repeatable setups.",
     description:
       "Studio photography and lighting techniques — from basic continuous light setups to controlled artificial light for portraits, product and editorial work.",
-    image: "/photos/academy/Cinematic Studio Portrait Workshop-2.png",
+    image: "/photos/academy/Cinematic Studio Portrait Workshop-2.webp",
     whoShouldJoin: [
       "Photographers building studio practices.",
       "Wedding and portrait photographers adding studio coverage.",
@@ -249,7 +249,7 @@ export const courses: Course[] = [
     tagline: "Story editing for moving images from shoot to final cut.",
     description:
       "Practical video editing training covering ingest, rough cut, colour-aware finishing and delivery for wedding films and creative video projects.",
-    image: "/photos/academy/Golden Hour Photography Workshop-3.png",
+    image: "/photos/academy/Golden Hour Photography Workshop-3.webp",
     whoShouldJoin: [
       "Wedding videographers and editors.",
       "Photographers adding editing to their service.",
@@ -296,7 +296,7 @@ export const courses: Course[] = [
     tagline: "Grade emotion into every frame.",
     description:
       "Colour grading education for photographers and videographers — understanding colour science, creative looks and finishing for a consistent visual signature.",
-    image: "/photos/academy/Cinematic Studio Portrait Workshop-2.png",
+    image: "/photos/academy/Cinematic Studio Portrait Workshop-2.webp",
     whoShouldJoin: [
       "Photographers and videographers wanting a signature grade.",
       "Editors expanding into creative colour work.",
@@ -345,5 +345,5 @@ export function getCourseBySlug(slug: string): Course | undefined {
 
 export function getCourseImage(slug: string): string {
   const course = getCourseBySlug(slug);
-  return course ? course.image : "/photos/academy/Photography Workshop in a Warm Studio-1.png";
+  return course ? course.image : "/photos/academy/Photography Workshop in a Warm Studio-1.webp";
 }

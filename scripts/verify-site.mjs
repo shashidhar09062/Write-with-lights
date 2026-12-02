@@ -1,8 +1,8 @@
 import { chromium } from "playwright";
 import fs from "node:fs";
 
-const BASE = "http://localhost:3000";
-const OUT = "/home/eazyway/projects/write-with-light/reports/screenshots";
+const BASE = process.env.BASE_URL ?? "http://localhost:3000";
+const OUT = process.env.SCREENSHOT_DIR ?? "/home/eazyway/projects/write-with-light/reports/screenshots";
 fs.mkdirSync(OUT, { recursive: true });
 
 const browser = await chromium.launch({ executablePath: "/usr/bin/google-chrome" });

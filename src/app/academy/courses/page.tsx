@@ -81,7 +81,7 @@ export default function AcademyCourses() {
           </div>
           <div className="relative aspect-[4/3] overflow-hidden bg-ink">
             <Image
-              src={academyIllustration?.src ?? "/photos/academy/Photography Workshop in a Warm Studio-1.png"}
+              src={academyIllustration?.src ?? "/photos/academy/Photography Workshop in a Warm Studio-1.webp"}
               alt={academyIllustration?.alt ?? "Academy illustration of a photography workshop"}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

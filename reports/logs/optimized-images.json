@@ -1,0 +1,619 @@
+{
+  "generatedAt": "2026-12-02T12:17:10.397Z",
+  "totals": {
+    "sourceBytes": 990477926,
+    "outputBytes": 34081146
+  },
+  "images": [
+    {
+      "key": "academy/Cinematic Studio Portrait Workshop-2.png",
+      "sourceBytes": 1993257,
+      "displayBytes": 64926,
+      "fullBytes": 81004,
+      "width": 1536,
+      "height": 1024,
+      "display": "public/photos/academy/Cinematic Studio Portrait Workshop-2.webp",
+      "full": "public/photos/academy/Cinematic Studio Portrait Workshop-2-full.webp"
+    },
+    {
+      "key": "academy/Golden Hour Photography Workshop-3.png",
+      "sourceBytes": 2273187,
+      "displayBytes": 134882,
+      "fullBytes": 171508,
+      "width": 1672,
+      "height": 941,
+      "display": "public/photos/academy/Golden Hour Photography Workshop-3.webp",
+      "full": "public/photos/academy/Golden Hour Photography Workshop-3-full.webp"
+    },
+    {
+      "key": "academy/Photography Workshop in a Warm Studio-1.png",
+      "sourceBytes": 2113629,
+      "displayBytes": 93706,
+      "fullBytes": 114062,
+      "width": 1536,
+      "height": 1024,
+      "display": "public/photos/academy/Photography Workshop in a Warm Studio-1.webp",
+      "full": "public/photos/academy/Photography Workshop in a Warm Studio-1-full.webp"
+    },
+    {
+      "key": "events/IMG_2689.JPG.jpeg",
+      "sourceBytes": 12630426,
+      "displayBytes": 75602,
+      "fullBytes": 239866,
+      "width": 3000,
+      "height": 2000,
+      "display": "public/photos/events/IMG_2689.JPG.webp",
+      "full": "public/photos/events/IMG_2689.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_0069.JPG.jpeg",
+      "sourceBytes": 9845396,
+      "displayBytes": 45934,
+      "fullBytes": 156374,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_0069.JPG.webp",
+      "full": "public/photos/fashion/IMG_0069.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_0070.JPG.jpeg",
+      "sourceBytes": 14838613,
+      "displayBytes": 62166,
+      "fullBytes": 171802,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_0070.JPG.webp",
+      "full": "public/photos/fashion/IMG_0070.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_0074.JPG.jpeg",
+      "sourceBytes": 13623225,
+      "displayBytes": 47952,
+      "fullBytes": 144572,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_0074.JPG.webp",
+      "full": "public/photos/fashion/IMG_0074.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_0075.JPG.jpeg",
+      "sourceBytes": 14355931,
+      "displayBytes": 60588,
+      "fullBytes": 158516,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_0075.JPG.webp",
+      "full": "public/photos/fashion/IMG_0075.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2518.JPG.jpeg",
+      "sourceBytes": 26904970,
+      "displayBytes": 229634,
+      "fullBytes": 695930,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2518.JPG.webp",
+      "full": "public/photos/fashion/IMG_2518.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2537.JPG.jpeg",
+      "sourceBytes": 33935880,
+      "displayBytes": 325100,
+      "fullBytes": 998350,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2537.JPG.webp",
+      "full": "public/photos/fashion/IMG_2537.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2539.JPG.jpeg",
+      "sourceBytes": 26749475,
+      "displayBytes": 161408,
+      "fullBytes": 919402,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2539.JPG.webp",
+      "full": "public/photos/fashion/IMG_2539.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2610.JPG.jpeg",
+      "sourceBytes": 17987696,
+      "displayBytes": 53106,
+      "fullBytes": 167128,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2610.JPG.webp",
+      "full": "public/photos/fashion/IMG_2610.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2616.JPG.jpeg",
+      "sourceBytes": 24133724,
+      "displayBytes": 69560,
+      "fullBytes": 438220,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2616.JPG.webp",
+      "full": "public/photos/fashion/IMG_2616.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2618.JPG.jpeg",
+      "sourceBytes": 22779575,
+      "displayBytes": 35458,
+      "fullBytes": 352070,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2618.JPG.webp",
+      "full": "public/photos/fashion/IMG_2618.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2623.JPG.jpeg",
+      "sourceBytes": 24629149,
+      "displayBytes": 38064,
+      "fullBytes": 324988,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2623.JPG.webp",
+      "full": "public/photos/fashion/IMG_2623.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2624.JPG.jpeg",
+      "sourceBytes": 24415752,
+      "displayBytes": 41226,
+      "fullBytes": 372002,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2624.JPG.webp",
+      "full": "public/photos/fashion/IMG_2624.JPG-full.webp"
+    },
+    {
+      "key": "fashion/IMG_2628.JPG.jpeg",
+      "sourceBytes": 21429650,
+      "displayBytes": 52108,
+      "fullBytes": 436226,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/fashion/IMG_2628.JPG.webp",
+      "full": "public/photos/fashion/IMG_2628.JPG-full.webp"
+    },
+    {
+      "key": "founder/WhatsApp Image 2026-11-21 at 6.05.33 PM.jpeg",
+      "sourceBytes": 252742,
+      "displayBytes": 46238,
+      "fullBytes": 58752,
+      "width": 1073,
+      "height": 1407,
+      "display": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.33 PM.webp",
+      "full": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.33 PM-full.webp"
+    },
+    {
+      "key": "founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (1).jpeg",
+      "sourceBytes": 199191,
+      "displayBytes": 45940,
+      "fullBytes": 57282,
+      "width": 963,
+      "height": 1316,
+      "display": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (1).webp",
+      "full": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (1)-full.webp"
+    },
+    {
+      "key": "founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (2).jpeg",
+      "sourceBytes": 135728,
+      "displayBytes": 34826,
+      "fullBytes": 42740,
+      "width": 708,
+      "height": 1258,
+      "display": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (2).webp",
+      "full": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (2)-full.webp"
+    },
+    {
+      "key": "founder/WhatsApp Image 2026-11-21 at 6.05.34 PM.jpeg",
+      "sourceBytes": 220513,
+      "displayBytes": 65482,
+      "fullBytes": 82752,
+      "width": 1080,
+      "height": 1171,
+      "display": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM.webp",
+      "full": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM-full.webp"
+    },
+    {
+      "key": "founder/WhatsApp Image 2026-11-21 at 6.05.35 PM.jpeg",
+      "sourceBytes": 185990,
+      "displayBytes": 35160,
+      "fullBytes": 43844,
+      "width": 1080,
+      "height": 1213,
+      "display": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.35 PM.webp",
+      "full": "public/photos/founder/WhatsApp Image 2026-11-21 at 6.05.35 PM-full.webp"
+    },
+    {
+      "key": "portraits/0049F3D2-3C25-4AA8-92E9-B12F50773B58.JPG.jpeg",
+      "sourceBytes": 18951174,
+      "displayBytes": 61704,
+      "fullBytes": 183348,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/0049F3D2-3C25-4AA8-92E9-B12F50773B58.JPG.webp",
+      "full": "public/photos/portraits/0049F3D2-3C25-4AA8-92E9-B12F50773B58.JPG-full.webp"
+    },
+    {
+      "key": "portraits/04775EE5-6430-4AD2-B0BD-194A489BACA3.JPG.jpeg",
+      "sourceBytes": 1665796,
+      "displayBytes": 347634,
+      "fullBytes": 1100534,
+      "width": 3000,
+      "height": 2250,
+      "display": "public/photos/portraits/04775EE5-6430-4AD2-B0BD-194A489BACA3.JPG.webp",
+      "full": "public/photos/portraits/04775EE5-6430-4AD2-B0BD-194A489BACA3.JPG-full.webp"
+    },
+    {
+      "key": "portraits/0663608A-FE82-41FA-A319-0AFA10F7BB86.JPG.jpeg",
+      "sourceBytes": 16629950,
+      "displayBytes": 182542,
+      "fullBytes": 497228,
+      "width": 3000,
+      "height": 2000,
+      "display": "public/photos/portraits/0663608A-FE82-41FA-A319-0AFA10F7BB86.JPG.webp",
+      "full": "public/photos/portraits/0663608A-FE82-41FA-A319-0AFA10F7BB86.JPG-full.webp"
+    },
+    {
+      "key": "portraits/0C291B95-747E-4501-B962-2B763FE810B8.JPG.jpeg",
+      "sourceBytes": 22567921,
+      "displayBytes": 128266,
+      "fullBytes": 370178,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/0C291B95-747E-4501-B962-2B763FE810B8.JPG.webp",
+      "full": "public/photos/portraits/0C291B95-747E-4501-B962-2B763FE810B8.JPG-full.webp"
+    },
+    {
+      "key": "portraits/3F43709D-DAC1-4CA6-8F90-E8DCE25031D2.JPG.jpeg",
+      "sourceBytes": 19268304,
+      "displayBytes": 99080,
+      "fullBytes": 286366,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/3F43709D-DAC1-4CA6-8F90-E8DCE25031D2.JPG.webp",
+      "full": "public/photos/portraits/3F43709D-DAC1-4CA6-8F90-E8DCE25031D2.JPG-full.webp"
+    },
+    {
+      "key": "portraits/5B73A2FE-5E96-4DF1-98C5-8611B40088EB.PNG",
+      "sourceBytes": 185245,
+      "displayBytes": 59594,
+      "fullBytes": 72480,
+      "width": 1080,
+      "height": 1350,
+      "display": "public/photos/portraits/5B73A2FE-5E96-4DF1-98C5-8611B40088EB.webp",
+      "full": "public/photos/portraits/5B73A2FE-5E96-4DF1-98C5-8611B40088EB-full.webp"
+    },
+    {
+      "key": "portraits/82289514-760D-4B52-9BD4-863FD1233C02.JPG.jpeg",
+      "sourceBytes": 22239442,
+      "displayBytes": 92176,
+      "fullBytes": 329180,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/82289514-760D-4B52-9BD4-863FD1233C02.JPG.webp",
+      "full": "public/photos/portraits/82289514-760D-4B52-9BD4-863FD1233C02.JPG-full.webp"
+    },
+    {
+      "key": "portraits/A77B907B-AAE4-48FD-ACCF-5B1D94385117.JPG.jpeg",
+      "sourceBytes": 4239449,
+      "displayBytes": 62400,
+      "fullBytes": 268260,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/A77B907B-AAE4-48FD-ACCF-5B1D94385117.JPG.webp",
+      "full": "public/photos/portraits/A77B907B-AAE4-48FD-ACCF-5B1D94385117.JPG-full.webp"
+    },
+    {
+      "key": "portraits/BD4A684E-ABA1-411E-B22C-8A12EEF23EB2.JPG.jpeg",
+      "sourceBytes": 11342790,
+      "displayBytes": 76282,
+      "fullBytes": 242726,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/BD4A684E-ABA1-411E-B22C-8A12EEF23EB2.JPG.webp",
+      "full": "public/photos/portraits/BD4A684E-ABA1-411E-B22C-8A12EEF23EB2.JPG-full.webp"
+    },
+    {
+      "key": "portraits/D2CB4E04-979C-48D9-A33B-FAB19E75E22F.JPG.jpeg",
+      "sourceBytes": 16607784,
+      "displayBytes": 79618,
+      "fullBytes": 239456,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/D2CB4E04-979C-48D9-A33B-FAB19E75E22F.JPG.webp",
+      "full": "public/photos/portraits/D2CB4E04-979C-48D9-A33B-FAB19E75E22F.JPG-full.webp"
+    },
+    {
+      "key": "portraits/DFE35983-C8F7-4A20-825E-E0C5EAC5CA1C.JPG.jpeg",
+      "sourceBytes": 16911119,
+      "displayBytes": 69966,
+      "fullBytes": 227128,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/DFE35983-C8F7-4A20-825E-E0C5EAC5CA1C.JPG.webp",
+      "full": "public/photos/portraits/DFE35983-C8F7-4A20-825E-E0C5EAC5CA1C.JPG-full.webp"
+    },
+    {
+      "key": "portraits/EB39FB7B-5B5E-4C39-B27B-31BA2D962EBA.JPG.jpeg",
+      "sourceBytes": 23995059,
+      "displayBytes": 86970,
+      "fullBytes": 247838,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/EB39FB7B-5B5E-4C39-B27B-31BA2D962EBA.JPG.webp",
+      "full": "public/photos/portraits/EB39FB7B-5B5E-4C39-B27B-31BA2D962EBA.JPG-full.webp"
+    },
+    {
+      "key": "portraits/IMG_0534.JPG.jpeg",
+      "sourceBytes": 18199331,
+      "displayBytes": 119024,
+      "fullBytes": 424160,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/IMG_0534.JPG.webp",
+      "full": "public/photos/portraits/IMG_0534.JPG-full.webp"
+    },
+    {
+      "key": "portraits/IMG_0535.JPG.jpeg",
+      "sourceBytes": 17196570,
+      "displayBytes": 69484,
+      "fullBytes": 218736,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/portraits/IMG_0535.JPG.webp",
+      "full": "public/photos/portraits/IMG_0535.JPG-full.webp"
+    },
+    {
+      "key": "portraits/IMG_0552.JPEG",
+      "sourceBytes": 7939777,
+      "displayBytes": 37210,
+      "fullBytes": 143594,
+      "width": 1688,
+      "height": 3000,
+      "display": "public/photos/portraits/IMG_0552.webp",
+      "full": "public/photos/portraits/IMG_0552-full.webp"
+    },
+    {
+      "key": "portraits/IMG_2236.JPG.jpeg",
+      "sourceBytes": 1290197,
+      "displayBytes": 93474,
+      "fullBytes": 218390,
+      "width": 2022,
+      "height": 1059,
+      "display": "public/photos/portraits/IMG_2236.JPG.webp",
+      "full": "public/photos/portraits/IMG_2236.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_1739.JPG.jpeg",
+      "sourceBytes": 11140633,
+      "displayBytes": 85314,
+      "fullBytes": 258518,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_1739.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_1739.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_1740.JPG.jpeg",
+      "sourceBytes": 14056673,
+      "displayBytes": 57294,
+      "fullBytes": 188648,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_1740.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_1740.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_2193.JPG.jpeg",
+      "sourceBytes": 21113482,
+      "displayBytes": 122938,
+      "fullBytes": 421604,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_2193.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_2193.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_2994.JPG.jpeg",
+      "sourceBytes": 28825221,
+      "displayBytes": 63774,
+      "fullBytes": 727552,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_2994.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_2994.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_2996.JPG.jpeg",
+      "sourceBytes": 38266871,
+      "displayBytes": 81478,
+      "fullBytes": 972460,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_2996.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_2996.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_2998.JPG.jpeg",
+      "sourceBytes": 48663632,
+      "displayBytes": 113214,
+      "fullBytes": 1130490,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_2998.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_2998.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_3002.JPG.jpeg",
+      "sourceBytes": 32117968,
+      "displayBytes": 52278,
+      "fullBytes": 655898,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_3002.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_3002.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_3003.JPG.jpeg",
+      "sourceBytes": 31840142,
+      "displayBytes": 54328,
+      "fullBytes": 731326,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_3003.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_3003.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_3005.JPG.jpeg",
+      "sourceBytes": 3207496,
+      "displayBytes": 217032,
+      "fullBytes": 679390,
+      "width": 1688,
+      "height": 2532,
+      "display": "public/photos/pre-weddings/IMG_3005.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_3005.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_3007.JPG.jpeg",
+      "sourceBytes": 10671718,
+      "displayBytes": 314202,
+      "fullBytes": 1915210,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_3007.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_3007.JPG-full.webp"
+    },
+    {
+      "key": "pre-weddings/IMG_3009.JPG.jpeg",
+      "sourceBytes": 12073725,
+      "displayBytes": 181040,
+      "fullBytes": 1203474,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/pre-weddings/IMG_3009.JPG.webp",
+      "full": "public/photos/pre-weddings/IMG_3009.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_2679.JPG.jpeg",
+      "sourceBytes": 10969102,
+      "displayBytes": 167714,
+      "fullBytes": 529874,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_2679.JPG.webp",
+      "full": "public/photos/weddings/IMG_2679.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_2682.JPG.jpeg",
+      "sourceBytes": 20294551,
+      "displayBytes": 108078,
+      "fullBytes": 360832,
+      "width": 3000,
+      "height": 2000,
+      "display": "public/photos/weddings/IMG_2682.JPG.webp",
+      "full": "public/photos/weddings/IMG_2682.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_2684.JPG.jpeg",
+      "sourceBytes": 14583764,
+      "displayBytes": 199676,
+      "fullBytes": 735930,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_2684.JPG.webp",
+      "full": "public/photos/weddings/IMG_2684.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3001.JPG.jpeg",
+      "sourceBytes": 4748232,
+      "displayBytes": 75724,
+      "fullBytes": 881406,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3001.JPG.webp",
+      "full": "public/photos/weddings/IMG_3001.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3176.JPG.jpeg",
+      "sourceBytes": 14893470,
+      "displayBytes": 190900,
+      "fullBytes": 984600,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3176.JPG.webp",
+      "full": "public/photos/weddings/IMG_3176.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3177.JPG.jpeg",
+      "sourceBytes": 28269665,
+      "displayBytes": 165060,
+      "fullBytes": 753674,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3177.JPG.webp",
+      "full": "public/photos/weddings/IMG_3177.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3178.JPG.jpeg",
+      "sourceBytes": 22034584,
+      "displayBytes": 149802,
+      "fullBytes": 617572,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3178.JPG.webp",
+      "full": "public/photos/weddings/IMG_3178.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3181.JPG.jpeg",
+      "sourceBytes": 1699636,
+      "displayBytes": 35180,
+      "fullBytes": 136554,
+      "width": 1571,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3181.JPG.webp",
+      "full": "public/photos/weddings/IMG_3181.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3183.JPG.jpeg",
+      "sourceBytes": 31989696,
+      "displayBytes": 188432,
+      "fullBytes": 688970,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3183.JPG.webp",
+      "full": "public/photos/weddings/IMG_3183.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3184.JPG.jpeg",
+      "sourceBytes": 21129465,
+      "displayBytes": 87502,
+      "fullBytes": 329700,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3184.JPG.webp",
+      "full": "public/photos/weddings/IMG_3184.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3186.JPG.jpeg",
+      "sourceBytes": 31395212,
+      "displayBytes": 170140,
+      "fullBytes": 1108258,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3186.JPG.webp",
+      "full": "public/photos/weddings/IMG_3186.JPG-full.webp"
+    },
+    {
+      "key": "weddings/IMG_3188.JPG.jpeg",
+      "sourceBytes": 21629381,
+      "displayBytes": 96688,
+      "fullBytes": 309936,
+      "width": 2000,
+      "height": 3000,
+      "display": "public/photos/weddings/IMG_3188.JPG.webp",
+      "full": "public/photos/weddings/IMG_3188.JPG-full.webp"
+    }
+  ]
+}

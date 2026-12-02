@@ -16,6 +16,7 @@ export interface PhotoMeta {
   originalLocation: string;
   /** Public path served from /public/photos/<category>/<file>. */
   src: string;
+  /** Original dimensions retained for layout; web derivatives keep the same ratio. */
   alt: string;
   /** Visual subject description (also used as the accessible image description). */
   subject: string;
@@ -59,6 +60,8 @@ const p = (
 ): PhotoMeta => {
   const folder = PHOTO_DIRS[category];
   const identifier = `${folder}/${filename}`;
+  // Static asset URL for the generated display WebP; originals stay in /photos.
+  const src = `/photos/${identifier.replace(/\.[^.]+$/, "")}.webp`;
   const stat = ORIGINAL_FILE_STATS[identifier];
   const resolvedWidth = stat?.width ?? width;
   const resolvedHeight = stat?.height ?? height;
@@ -80,7 +83,7 @@ const p = (
   return {
     identifier,
     originalLocation: `photos/${identifier}`,
-    src: `/photos/${identifier}`,
+    src,
     alt,
     subject: extra.subject ?? alt,
     width: resolvedWidth,
@@ -559,7 +562,7 @@ export function photoSrc(filename: string): string {
     (candidate) => candidate.endsWith(`/${filename}`) || candidate === filename,
   );
   const photo = key ? photos[key] : undefined;
-  return photo ? photo.src : `/photos/${filename}`;
+  return photo ? photo.src : `/photos/${filename.replace(/\.[^.]+$/, "")}.webp`;
 }
 
 export interface PhotoCategoryDataMap {

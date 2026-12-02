@@ -38,7 +38,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-[1600px] items-center gap-14 px-5 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24">
           <div className="relative aspect-[4/5] overflow-hidden bg-espresso">
             <Image
-              src={brandPhoto?.src ?? "/photos/portraits/EB39FB7B-5B5E-4C39-B27B-31BA2D962EBA.JPG.jpeg"}
+              src={brandPhoto?.src ?? "/photos/portraits/EB39FB7B-5B5E-4C39-B27B-31BA2D962EBA.JPG.webp"}
               alt={brandPhoto?.alt ?? "Considered portrait photograph by WRITE WITH LIGHT PHOTOGRAPHY"}
               fill
               sizes="(max-width: 1024px) 100vw, 42vw"
@@ -114,7 +114,7 @@ export default function Home() {
             className="group relative min-h-[440px] overflow-hidden bg-ink lg:min-h-[580px]"
           >
             <Image
-              src={heroPhoto?.src ?? "/photos/pre-weddings/IMG_2998.JPG.jpeg"}
+              src={heroPhoto?.src ?? "/photos/pre-weddings/IMG_2998.JPG.webp"}
               alt={heroPhoto?.alt ?? "Cinematic pre-wedding photograph captured in dramatic light by WRITE WITH LIGHT Photography"}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -148,7 +148,7 @@ export default function Home() {
           >
             <div className="absolute inset-y-0 right-0 w-[52%]">
               <Image
-                src="/photos/academy/Cinematic Studio Portrait Workshop-2.png"
+                src="/photos/academy/Cinematic Studio Portrait Workshop-2.webp"
                 alt="Academy illustration: cinematic studio portrait workshop"
                 fill
                 sizes="(max-width: 1024px) 100vw, 26vw"
@@ -200,7 +200,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-[1200px] gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-ink-3">
             <Image
-              src="/photos/academy/Golden Hour Photography Workshop-3.png"
+              src="/photos/academy/Golden Hour Photography Workshop-3.webp"
               alt="Academy illustration: golden hour photography workshop"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -229,7 +229,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-[1200px] gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-ink-3">
             <Image
-              src={founderPhoto?.src ?? "/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (2).jpeg"}
+              src={founderPhoto?.src ?? "/photos/founder/WhatsApp Image 2026-11-21 at 6.05.34 PM (2).webp"}
               alt={founderPhoto?.alt ?? "Founder portrait captured by WRITE WITH LIGHT Photography"}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -339,7 +339,7 @@ export default function Home() {
             <div className="absolute -bottom-4 -right-4 hidden h-full w-full border border-bronze/50 sm:block" aria-hidden="true" />
             <div className="relative aspect-[5/4] overflow-hidden bg-ink">
               <Image
-                src={photoCategories.fashion.photos[0]?.src ?? "/photos/fashion/IMG_0001.JPG.jpeg"}
+                src={photoCategories.fashion.photos[0]?.src ?? "/photos/fashion/IMG_0001.JPG.webp"}
                 alt={photoCategories.fashion.photos[0]?.alt ?? "Editorial fashion photograph by WRITE WITH LIGHT PHOTOGRAPHY"}
                 fill
                 sizes="(max-width: 1024px) 100vw, 42vw"

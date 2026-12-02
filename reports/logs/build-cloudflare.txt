@@ -1,0 +1,53 @@
+npm notice run write-with-light@0.1.0 build
+npm notice run next build
+▲ Next.js 16.4.6 (Turbopack)
+⚠ Warning: Next.js ignored package-lock.json in /home/eazyway because it is outside the current Git repository (/home/eazyway/projects/write-with-light).
+ To use this directory, set `turbopack.root` in your Next.js config.
+
+✓ Running next.config.ts took 30ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.1s
+  Running TypeScript ...
+  Finished TypeScript in 2.2s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/30) ...
+  Generating static pages using 7 workers (7/30) 
+  Generating static pages using 7 workers (14/30) 
+  Generating static pages using 7 workers (22/30) 
+✓ Generating static pages using 7 workers (30/30) in 606ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /academy
+├ ○ /academy/courses
+├   /academy/courses/[slug]
+│ ├ ● /academy/courses/photography-fundamentals
+│ ├ ● /academy/courses/wedding-photography
+│ ├ ● /academy/courses/videography-cinematography
+│ └ ● [+3 more paths]
+├ ○ /contact
+├ ○ /portfolio
+├ ○ /portfolio/events
+├ ○ /portfolio/fashion
+├ ○ /portfolio/portraits
+├ ○ /portfolio/pre-weddings
+├ ○ /portfolio/weddings
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+├ ○ /studio
+├ ○ /studio/events
+├ ○ /studio/fashion
+├ ○ /studio/portraits
+├ ○ /studio/pre-weddings
+├ ○ /studio/weddings
+└ ○ /terms-and-conditions
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
