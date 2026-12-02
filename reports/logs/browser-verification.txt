@@ -1,0 +1,77 @@
+PASS  home: title
+PASS  home: h1 visible
+PASS  home: navigation links
+PASS  home: footer visible
+PASS  home: hero photograph loaded
+PASS  home: hero carousel advances — Featured photograph 1 of 4 -> Featured photograph 2 of 4
+PASS  home: section "We keep the feeling"
+PASS  home: section "Selected Work"
+PASS  home: section "The Studio"
+PASS  home: section "The Academy"
+PASS  home: section "Practices built on craft"
+PASS  home: section "Collections worth remembering"
+PASS  home: section "Teaching the craft"
+PASS  home: section "Girish Payani"
+PASS  home: section "Follow the Light"
+PASS  home: section "Have a story to light"
+PASS  home: warm editorial surface applied — rgb(238, 228, 211)
+PASS  home: real founder photograph — /_next/image?url=%2Fphotos%2Ffounder%2FWhatsApp%20Image%202026-11-21%20at%206.05.34%20PM%20(2).jpeg&w=3840&q=75
+PASS  portfolio: complete gallery count — 53 photographs
+PASS  portfolio: no duplicate photographs — 53 unique sources
+PASS  portfolio: category filter — 53 -> 13
+PASS  portfolio: lightbox opens
+PASS  portfolio: lightbox keyboard navigation
+PASS  portfolio: lightbox closes on Escape
+PASS  portfolio/weddings: accurate count — 12 (expected 12)
+PASS  portfolio/weddings: count label
+PASS  portfolio/pre-weddings: accurate count — 11 (expected 11)
+PASS  portfolio/pre-weddings: count label
+PASS  portfolio/portraits: accurate count — 16 (expected 16)
+PASS  portfolio/portraits: count label
+PASS  portfolio/fashion: accurate count — 13 (expected 13)
+PASS  portfolio/fashion: count label
+PASS  portfolio/events: accurate count — 1 (expected 1)
+PASS  portfolio/events: count label
+PASS  contact: form present
+PASS  contact: review step
+PASS  contact: WhatsApp deep link — https://wa.me/918208716150?text=Hi!%20I'm%20reaching%20out%2
+PASS  contact: Instagram link present
+PASS  route /studio: h1
+PASS  route /academy: h1
+PASS  route /academy/courses: h1
+PASS  route /about: h1
+PASS  route /privacy-policy: h1
+PASS  route /terms-and-conditions: h1
+PASS  academy: illustrations explicitly labelled — 3 captions
+PASS  mobile 375: no horizontal overflow — overflow=0px
+PASS  mobile 375: menu opens
+PASS  mobile 375: menu navigation
+PASS  responsive 390px /: no overflow — overflow=0px
+PASS  responsive 390px /portfolio: no overflow — overflow=0px
+PASS  responsive 390px /studio: no overflow — overflow=0px
+PASS  responsive 390px /academy: no overflow — overflow=0px
+PASS  responsive 390px /contact: no overflow — overflow=0px
+PASS  responsive 768px /: no overflow — overflow=0px
+PASS  responsive 768px /portfolio: no overflow — overflow=0px
+PASS  responsive 768px /studio: no overflow — overflow=0px
+PASS  responsive 768px /academy: no overflow — overflow=0px
+PASS  responsive 768px /contact: no overflow — overflow=0px
+PASS  responsive 1440px /: no overflow — overflow=0px
+PASS  responsive 1440px /portfolio: no overflow — overflow=0px
+PASS  responsive 1440px /studio: no overflow — overflow=0px
+PASS  responsive 1440px /academy: no overflow — overflow=0px
+PASS  responsive 1440px /contact: no overflow — overflow=0px
+PASS  responsive 1920px /: no overflow — overflow=0px
+PASS  responsive 1920px /portfolio: no overflow — overflow=0px
+PASS  responsive 1920px /studio: no overflow — overflow=0px
+PASS  responsive 1920px /academy: no overflow — overflow=0px
+PASS  responsive 1920px /contact: no overflow — overflow=0px
+PASS  mobile lightbox: swipe navigates
+PASS  home: all images load — 23/23
+PASS  portfolio: all images load — 53/53
+PASS  studio: all images load — 6/6
+PASS  academy: all images load — 3/3
+PASS  about: all images load — 2/2
+PASS  browser console: no unexpected errors
+
+--- 75/75 CHECKS PASSED ---

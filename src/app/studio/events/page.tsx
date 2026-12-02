@@ -1,0 +1,54 @@
+import type { Metadata } from "next";
+import PageHero from "@/components/page-hero";
+import Gallery from "@/components/gallery";
+import SectionHeading from "@/components/section-heading";
+import WhatsAppCta from "@/components/whatsapp-cta";
+import { getCategoryBySlug } from "@/data/photos";
+import { services } from "@/data/business";
+import { SITE } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Event Photography",
+  description: `Event photography by ${SITE.name} in Vijayapura, Karnataka — candid coverage of celebrations and events.`,
+};
+
+export default function StudioEvents() {
+  const category = getCategoryBySlug("events");
+  const service = services.find((item) => item.id === "event");
+
+  return (
+    <main id="main-content">
+      <PageHero
+        eyebrow="Event Photography"
+        title="Event Photography"
+        lede={
+          service?.description ??
+          "Candid event and celebration coverage using available light and fast storytelling."
+        }
+      />
+
+      {category ? (
+        <section className="bg-ink-2 py-20 sm:py-28" aria-labelledby="event-gallery">
+          <div className="mx-auto max-w-[1600px] px-5 sm:px-8">
+            <SectionHeading
+              eyebrow="Original Collection"
+              title={category.label}
+              lede={category.tagline}
+            />
+            <p className="mt-4 text-sm tracking-[0.2em] text-mist uppercase">
+              {category.photos.length} photographs
+            </p>
+            <div className="mt-10">
+              <Gallery photos={category.photos} />
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      <WhatsAppCta
+        title="Covering your event?"
+        description="Share the date, venue and expected coverage needs — the studio will respond on WhatsApp."
+      />
+    </main>
+  );
+}

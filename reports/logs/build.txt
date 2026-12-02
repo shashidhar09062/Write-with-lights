@@ -1,0 +1,56 @@
+npm notice run write-with-light@0.1.0 build
+npm notice run next build
+▲ Next.js 16.4.6 (Turbopack)
+⚠ Warning: Next.js ignored package-lock.json in /home/eazyway because it would include your home directory (/home/eazyway).
+ To use this directory, set `turbopack.root` in your Next.js config.
+
+✓ Running next.config.ts took 57ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.4s
+  Running TypeScript ...
+  Finished TypeScript in 6.6s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/31) ...
+  Generating static pages using 7 workers (7/31) 
+  Generating static pages using 7 workers (15/31) 
+  Generating static pages using 7 workers (23/31) 
+✓ Generating static pages using 7 workers (31/31) in 2.1s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /academy
+├ ○ /academy/courses
+├   /academy/courses/[slug]
+│ ├ ◐ /academy/courses/[slug]
+│ ├ ○ /academy/courses/photography-fundamentals
+│ ├ ○ /academy/courses/wedding-photography
+│ └ ◐ [+4 more paths]
+├ ○ /contact
+├ ○ /portfolio
+├ ○ /portfolio/events
+├ ○ /portfolio/fashion
+├ ○ /portfolio/portraits
+├ ○ /portfolio/pre-weddings
+├ ○ /portfolio/weddings
+├ ○ /privacy-policy
+├ ○ /robots.txt
+├ ƒ /sitemap.xml
+├ ○ /studio
+├ ○ /studio/events
+├ ○ /studio/fashion
+├ ○ /studio/portraits
+├ ○ /studio/pre-weddings
+├ ○ /studio/weddings
+└ ○ /terms-and-conditions
+
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+ƒ  (Dynamic)            server-rendered on demand
+
